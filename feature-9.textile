@@ -2,26 +2,52 @@
 開始日時：N/A
 終了日時：
 
-***
 Asis：
 无
-
-
-***
 
 Tobe：
 初步建立音乐管理功能，包括导入，查看，备份，保存，编号，管理音乐等。
 
-***
 specification：
 N/A
 
-***
+
 Note:
 2016/11/15
 目前完成部分界面假设，已dev_merged，因优先度低，暂时不完全对应。
+
 ***
+11 mysql数据库转移
+開始日時：2016/11/25
+終了日時：
+
+Asis：
+使用sqlserver作为数据库
+
+Tobe：
+为了能够在internet环境使用，sqlserver转移至localhost mysql，为之后转移至服务器上做准备
+
+specification：
+config修改，部分不一致语法修改
+
+Note:
+2016/11/28
+考虑到优先度较低，暂时不merge
 
 ***
 
+12 文档整理
+開始日時：2016/11/29
+終了日時：
+
+Asis：
+N/A
+
+Tobe：
+剥离设计文档，文档结构与项目管理器一致化
+
+specification：
+N/A
+
+Note:
 ***
